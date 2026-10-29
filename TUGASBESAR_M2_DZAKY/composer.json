@@ -1,0 +1,9 @@
+{
+    "name": "dzaky/tugasbesar_m2_dzaky",
+    "autoload": {
+        "psr-4": {
+            "Dzaky\\TugasbesarM2Dzaky\\": "src/"
+        }
+    },
+    "require": {}
+}
