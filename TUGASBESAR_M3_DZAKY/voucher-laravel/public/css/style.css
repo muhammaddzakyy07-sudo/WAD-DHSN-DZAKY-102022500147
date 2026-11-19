@@ -1,0 +1,145 @@
+    body {
+    font-family: Arial;
+    background-color: gainsboro;
+}
+
+header {
+    background-color: rgb(87, 92, 84);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header button {
+    position: absolute;
+    left: 15px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+div {
+   margin-bottom: 10px;
+   
+}
+
+.admin-header {
+    background-color: rgb(84, 87, 83);
+    margin-bottom: 15px;
+    justify-content: left;
+}
+
+.voucher-form {
+    background-color: white;
+    width: 600px;
+    margin: 0 auto;
+    padding: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.voucher-form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.voucher-form label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.diskon-type label {
+    display: inline;
+    margin-bottom: 0;
+}
+
+.voucher-form > div {
+    margin-bottom: 20px;
+}
+
+.voucher-form button {
+    background-color: rgb(105, 108, 104);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.admin-header h1 {
+    font-size: 32px;
+}
+
+.btn-edit {
+    background-color: #007bff;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+.btn-edit:hover {
+    background-color: #0056b3;
+}
+
+/* Dropdown dan input angka */
+.voucher-form select,
+.voucher-form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Tabel voucher */
+.voucher-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.voucher-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.voucher-table th,
+.voucher-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.voucher-table th {
+    background-color: rgb(87, 92, 84);
+    color: white;
+}
+
+/* Tombol hapus */
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.voucher-form {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.voucher-form input,
+.voucher-form select {
+    box-sizing: border-box;
+}
